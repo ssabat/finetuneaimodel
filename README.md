@@ -11,6 +11,9 @@ saves the adapter separately from the base model. This is a runnable learning
 demo, not a production training recipe: the dataset is intentionally tiny, and
 the reported accuracy is computed on the same examples used for training.
 
+For a step-by-step setup and usage walkthrough, see the
+[fine-tuning guide](docs/finetuning-guide.md).
+
 ## Requirements
 
 - Python 3.9 or newer
